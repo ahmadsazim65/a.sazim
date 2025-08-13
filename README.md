@@ -1,3 +1,33 @@
+ 👋 Hi, I'm Miraz Ahmad Sazim
+
+A passionate Web Developer | Digital Marketer | E-commerce Specialist from Bangladesh  
+
+📧 Email Me 👉 [mdsazim55@gmail.com](mailto:mdsazim55@gmail.com) for collaboration, projects, or just to say hi! 😄
+
+
+🛠 **I'm currently working on:** ERP app for showroom management  
+📚 **I'm currently learning:** Full-stack JavaScript development  
+🤝 **I'm looking to collaborate on:** Web development and e-commerce projects  
+🔍 **I'm looking for help with:** Advanced Laravel & API integrations  
+💬 **Ask me about:** Digital marketing, Google Ads, Meta Ads, and web design  
+📩 **How to reach me:** mdsazim55@gmail.com
+🧑‍💻 **Pronouns:** He/Him  
+⚡ **Fun fact:** I love mixing code & creativity — sometimes my CSS dreams in Tailwind! 
+
+<!-- Profile README -->
+
+<h1 align="center">Hi 👋, I'm Miraz Ahmad Sazim</h1>
+<h3 align="center">Love to Code</h3>
+
+<p align="center">
+  <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" alt="Coding" width="400"/>
+</p>
+
+<!-- Badges -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mirazahmadsazim&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
+
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)]([https://facebook.com/Ahmad Sazim](https://facebook.com/Ahmad Sazim)) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/a.sazim) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([https://linkedin.com/in/Miraz Ahmad Sazim](https://www.linkedin.com/in/miraz-ahmad-sazim-831545230/) ) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Ahmad Sazim) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mdsazim55@gmail.com) 
